@@ -13,7 +13,7 @@ public class Mensch {
 		return this.alter;
 	}
 	public int getGebJahr() {
-		return this.alter;
+		return this.gebJahr;
 	}
 	
 	// setter
